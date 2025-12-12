@@ -24,3 +24,47 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.custom-table .ant-table {
+  background: transparent;
+}
+
+.custom-table .ant-table-thead > tr > th {
+  background-color: #f1f5f9;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.custom-table .ant-table-tbody > tr > td {
+  background-color: #ffffff;
+  font-size: 14px;
+}
+
+.custom-table .ant-table-container {
+  border-radius: 16px;
+}
+
+.custom-table .ant-table-container .ant-table-body {
+  scrollbar-width: thin;
+}
+
+.custom-table-footer .ant-table {
+  background: transparent;
+}
+
+.custom-table-footer .ant-table-pagination {
+  margin: 0;
+  padding: 0;
+}
+
+.user-table .ant-table-thead > tr > th {
+  background-color: #f4f7ff;
+  color: #1d4ed8;
+  font-weight: 600;
+  border-color: #dbeafe !important;
+}
+
+.user-table .ant-table-tbody > tr > td {
+  border-color: #e5edff !important;
+  font-size: 13px;
+}
